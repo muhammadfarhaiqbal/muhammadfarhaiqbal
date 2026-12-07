@@ -101,7 +101,7 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 
 | Certificate | Issuer | Earned | Credential |
 | --- | --- | --- | --- |
-| [Microsoft Applied Skills: Create and manage automated processes by using Power Automate (PL-7002)](https://learn.microsoft.com/en-us/credentials/certifications/applied-skills/create-and-manage-automated-processes-by-using-power-automate/) | Microsoft | 6 Dec 2026 | `A685A7AE6E133B46` |
+| [Microsoft Applied Skills: Create and manage automated processes by using Power Automate (PL-7002)](https://learn.microsoft.com/en-us/users/muhammadfarhaniqbal/credentials/applied-skill/create-and-manage-automated-processes-with-power-automate) | Microsoft | 6 Dec 2026 | `A685A7AE6E133B46` |
 | Front-End Development Internship Certificate | Internlytic Technologies | Dec 2026 | `INT-2026-000186` |
 | Cyber Security Internship Certificate | Internlytic Technologies | Dec 2026 | `INT-2026-000187` |
 
