@@ -14,6 +14,16 @@
 - 🚀 Co-founder @ **[Vesproux](https://vesproux.studio)** — building digital products and experiences
 - 💻 Developer focused on the web, Python and security-minded software
 - 🌱 Currently learning and building in public — check out my projects below
+- ✍️ **Social Media Manager** — managing the social media presence of poet **Shakir Shujabadi** since 2019
+
+```text
+$ whoami
+> muhammadfarhaiqbal — developer, builder & security learner
+$ focus
+> front-end · automation · cybersecurity
+$ currently
+> co-founding Vesproux · studying cybersecurity & digital forensics
+```
 
 ---
 
@@ -27,6 +37,19 @@
 
 More of my work is in the repositories below — including [farhaniqbal.live](https://github.com/muhammadfarhaiqbal/farhaniqbal.live), cybersecurity tools and learning projects.
 
+<details>
+<summary><b>➕ View more projects</b></summary>
+<br>
+
+| Project | Description | Tech |
+| --- | --- | --- |
+| [farhaniqbal.live](https://github.com/muhammadfarhaiqbal/farhaniqbal.live) | My portfolio site, live on GitHub Pages | JavaScript |
+| [cybersecurity-tools](https://github.com/muhammadfarhaiqbal/cybersecurity-tools) | Cybersecurity tools — password strength checker, localhost port scanner, and phishing URL checker | Python |
+| [basic-projects](https://github.com/muhammadfarhaiqbal/basic-projects) | Basic projects — to-do list app, weather app, calculator, student management system (C++), ATM system | — |
+| [portfolio](https://github.com/muhammadfarhaiqbal/portfolio) | Portfolio website | CSS |
+
+</details>
+
 ---
 
 ## 🛠️ Tech Stack
@@ -37,6 +60,52 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+
+---
+
+## 💼 Experience
+
+<details open>
+<summary><b>View my roles</b></summary>
+<br>
+
+| Role | Organization | Period | Focus |
+| --- | --- | --- | --- |
+| **Co-founder** | [Vesproux](https://vesproux.studio) | Ongoing | Building digital products and experiences where design, code and cybersecurity meet |
+| **Social Media Manager** | Poet **Shakir Shujabadi** | 2019 — Present | Managing his social media presence |
+| **Intern — Front-End Development & Cyber Security** | **Internlytic Technologies** | Nov 2026 — Dec 2026 | Front-End Development track and Cyber Security track |
+
+</details>
+
+---
+
+## 🎓 Education
+
+<details open>
+<summary><b>View my education</b></summary>
+<br>
+
+| Degree | Institution | Status | CGPA |
+| --- | --- | --- | --- |
+| **BS Cybersecurity & Digital Forensics** | **The Islamia University of Bahawalpur** | Graduating 2027 | 2.91 / 4.00 |
+
+</details>
+
+---
+
+## 📜 Certificates
+
+<details open>
+<summary><b>View my certificates</b></summary>
+<br>
+
+| Certificate | Issuer | Earned | Credential |
+| --- | --- | --- | --- |
+| [Microsoft Applied Skills: Create and manage automated processes by using Power Automate (PL-7002)](https://learn.microsoft.com/en-us/credentials/certifications/applied-skills/create-and-manage-automated-processes-by-using-power-automate/) | Microsoft | 6 Dec 2026 | `A685A7AE6E133B46` |
+| Front-End Development Internship Certificate | Internlytic Technologies | Dec 2026 | `INT-2026-000186` |
+| Cyber Security Internship Certificate | Internlytic Technologies | Dec 2026 | `INT-2026-000187` |
+
+</details>
 
 ---
 
