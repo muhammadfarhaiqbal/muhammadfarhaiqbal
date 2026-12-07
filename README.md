@@ -14,7 +14,6 @@
 - 🚀 Co-founder @ **[Vesproux](https://vesproux.studio)** — building digital products and experiences
 - 💻 Developer focused on the web, Python and security-minded software
 - 🌱 Currently learning and building in public — check out my projects below
-- ✍️ **Social Media Manager** — managing the social media presence of poet **Shakir Shujabadi** since 2019
 
 ```text
 $ whoami
@@ -72,7 +71,6 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 | Role | Organization | Period | Focus |
 | --- | --- | --- | --- |
 | **Co-founder** | [Vesproux](https://vesproux.studio) | Ongoing | Building digital products and experiences where design, code and cybersecurity meet |
-| **Social Media Manager** | Poet **Shakir Shujabadi** | 2019 — Present | Managing his social media presence |
 | **Intern — Front-End Development & Cyber Security** | **Internlytic Technologies** | Nov 2026 — Dec 2026 | Front-End Development track and Cyber Security track |
 
 </details>
