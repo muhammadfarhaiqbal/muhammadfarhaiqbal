@@ -69,7 +69,7 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 <br>
 
 | Role | Organization | Period | Focus |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | **Co-founder** | [Vesproux](https://vesproux.studio) | Ongoing | Building digital products and experiences where design, code and cybersecurity meet |
 | **Intern — Front-End Development & Cyber Security** | **Internlytic Technologies** | Nov 2026 — Dec 2026 | Front-End Development track and Cyber Security track |
 
@@ -84,7 +84,7 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 <br>
 
 | Degree | Institution | Status | CGPA |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | **BS Cybersecurity & Digital Forensics** | **The Islamia University of Bahawalpur** | Graduating 2027 | 2.91 / 4.00 |
 
 </details>
@@ -98,12 +98,50 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 <br>
 
 | Certificate | Issuer | Earned | Credential |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | [Microsoft Applied Skills: Create and manage automated processes by using Power Automate (PL-7002)](https://learn.microsoft.com/en-us/users/muhammadfarhaniqbal/credentials/applied-skill/create-and-manage-automated-processes-with-power-automate) | Microsoft | 6 Dec 2026 | `A685A7AE6E133B46` |
 | Front-End Development Internship Certificate | Internlytic Technologies | Dec 2026 | `INT-2026-000186` |
 | Cyber Security Internship Certificate | Internlytic Technologies | Dec 2026 | `INT-2026-000187` |
 
 </details>
+
+---
+
+## 🎓 LinkedIn Learning Certificates
+
+<table>
+  <tr>
+    <td align="center"><b>The Cybersecurity Threat Landscape</b><br><img src="certificates/01-cybersecurity-threat-landscape.jpg" alt="The Cybersecurity Threat Landscape" width="400"></td>
+    <td align="center"><b>Cybersecurity Awareness: Cybersecurity Terminology</b><br><img src="certificates/02-cybersecurity-terminology.jpg" alt="Cybersecurity Awareness: Cybersecurity Terminology" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Microsoft Security Copilot</b><br><img src="certificates/03-microsoft-security-copilot.jpg" alt="Microsoft Security Copilot" width="400"></td>
+    <td align="center"><b>Cybersecurity Foundations</b><br><img src="certificates/04-cybersecurity-foundations.jpg" alt="Cybersecurity Foundations" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Learning Microsoft 365 Copilot for Work</b><br><img src="certificates/08-microsoft-365-copilot-for-work.jpg" alt="Learning Microsoft 365 Copilot for Work" width="400"></td>
+    <td align="center"><b>AI Productivity Hacks to Reimagine Your Workday and Career</b><br><img src="certificates/09-ai-productivity-hacks.jpg" alt="AI Productivity Hacks to Reimagine Your Workday and Career" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Copilot in Outlook: Maximize Your Workday Efficiency</b><br><img src="certificates/10-copilot-in-outlook.jpg" alt="Copilot in Outlook: Maximize Your Workday Efficiency" width="400"></td>
+    <td align="center"><b>Copilot in PowerPoint: From Prompt to Presentation</b><br><img src="certificates/11-copilot-in-powerpoint.jpg" alt="Copilot in PowerPoint: From Prompt to Presentation" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Microsoft Copilot: The Art of Prompting</b><br><img src="certificates/12-microsoft-copilot-art-of-prompting.jpg" alt="Microsoft Copilot: The Art of Prompting" width="400"></td>
+    <td align="center"><b>Amplify Your Critical Thinking with Generative AI</b><br><img src="certificates/13-amplify-critical-thinking-generative-ai.jpg" alt="Amplify Your Critical Thinking with Generative AI" width="400"></td>
+  </tr>
+</table>
+
+---
+
+## 🏅 Microsoft Certificates
+
+<table>
+  <tr>
+    <td align="center"><b>Career Essentials in Cybersecurity by Microsoft and LinkedIn</b><br><img src="certificates/05-career-essentials-in-cybersecurity.jpg" alt="Career Essentials in Cybersecurity by Microsoft and LinkedIn" width="400"></td>
+    <td align="center"><b>Microsoft Security Essentials Professional Certificate by Microsoft and LinkedIn</b><br><img src="certificates/07-microsoft-security-essentials-professional-certificate.jpg" alt="Microsoft Security Essentials Professional Certificate by Microsoft and LinkedIn" width="400"></td>
+  </tr>
+</table>
 
 ---
 
