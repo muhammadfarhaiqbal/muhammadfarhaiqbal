@@ -158,7 +158,7 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 ## 📫 Connect with Me
 
 - 🌐 Portfolio: [farhaniqbal.online](https://farhaniqbal.online)
-- 💼 LinkedIn: [linkedin.com/in/farhan-iqbal-74467744b](https://www.linkedin.com/in/farhan-iqbal-74467744b/)
+- 💼 LinkedIn: [linkedin.com/in/muhammad-farhan-iqbal-74467744b](https://www.linkedin.com/in/muhammad-farhan-iqbal-74467744b/)
 - 🧵 Threads: [@favfari](https://www.threads.net/@favfari)
 - 🏢 Vesproux: [vesproux.studio](https://vesproux.studio)
 
