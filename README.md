@@ -69,7 +69,7 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 <br>
 
 | Role | Organization | Period | Focus |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | **Co-founder** | [Vesproux](https://vesproux.studio) | Ongoing | Building digital products and experiences where design, code and cybersecurity meet |
 | **Intern — Front-End Development & Cyber Security** | **Internlytic Technologies** | Nov 2026 — Dec 2026 | Front-End Development track and Cyber Security track |
 
@@ -84,7 +84,7 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 <br>
 
 | Degree | Institution | Status | CGPA |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | **BS Cybersecurity & Digital Forensics** | **The Islamia University of Bahawalpur** | Graduating 2027 | 2.91 / 4.00 |
 
 </details>
@@ -98,7 +98,7 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 <br>
 
 | Certificate | Issuer | Earned | Credential |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | [Microsoft Applied Skills: Create and manage automated processes by using Power Automate (PL-7002)](https://learn.microsoft.com/en-us/users/muhammadfarhaniqbal/credentials/applied-skill/create-and-manage-automated-processes-with-power-automate) | Microsoft | 6 Dec 2026 | `A685A7AE6E133B46` |
 | Front-End Development Internship Certificate | Internlytic Technologies | Dec 2026 | `INT-2026-000186` |
 | Cyber Security Internship Certificate | Internlytic Technologies | Dec 2026 | `INT-2026-000187` |
@@ -111,24 +111,40 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 
 <table>
   <tr>
-    <td align="center"><b>The Cybersecurity Threat Landscape</b><br><img src="certificates/01-cybersecurity-threat-landscape.jpg" alt="The Cybersecurity Threat Landscape" width="400"></td>
-    <td align="center"><b>Cybersecurity Awareness: Cybersecurity Terminology</b><br><img src="certificates/02-cybersecurity-terminology.jpg" alt="Cybersecurity Awareness: Cybersecurity Terminology" width="400"></td>
+    <td align="center"><b>The Cybersecurity Threat Landscape</b><br><img src="certificates/linkedin-learning/01-cybersecurity-threat-landscape.jpg" alt="The Cybersecurity Threat Landscape" width="400"></td>
+    <td align="center"><b>Cybersecurity Awareness: Cybersecurity Terminology</b><br><img src="certificates/linkedin-learning/02-cybersecurity-terminology.jpg" alt="Cybersecurity Awareness: Cybersecurity Terminology" width="400"></td>
   </tr>
   <tr>
-    <td align="center"><b>Microsoft Security Copilot</b><br><img src="certificates/03-microsoft-security-copilot.jpg" alt="Microsoft Security Copilot" width="400"></td>
-    <td align="center"><b>Cybersecurity Foundations</b><br><img src="certificates/04-cybersecurity-foundations.jpg" alt="Cybersecurity Foundations" width="400"></td>
+    <td align="center"><b>Microsoft Security Copilot</b><br><img src="certificates/linkedin-learning/03-microsoft-security-copilot.jpg" alt="Microsoft Security Copilot" width="400"></td>
+    <td align="center"><b>Cybersecurity Foundations</b><br><img src="certificates/linkedin-learning/04-cybersecurity-foundations.jpg" alt="Cybersecurity Foundations" width="400"></td>
   </tr>
   <tr>
-    <td align="center"><b>Learning Microsoft 365 Copilot for Work</b><br><img src="certificates/08-microsoft-365-copilot-for-work.jpg" alt="Learning Microsoft 365 Copilot for Work" width="400"></td>
-    <td align="center"><b>AI Productivity Hacks to Reimagine Your Workday and Career</b><br><img src="certificates/09-ai-productivity-hacks.jpg" alt="AI Productivity Hacks to Reimagine Your Workday and Career" width="400"></td>
+    <td align="center"><b>Learning Microsoft 365 Copilot for Work</b><br><img src="certificates/linkedin-learning/08-microsoft-365-copilot-for-work.jpg" alt="Learning Microsoft 365 Copilot for Work" width="400"></td>
+    <td align="center"><b>AI Productivity Hacks to Reimagine Your Workday and Career</b><br><img src="certificates/linkedin-learning/09-ai-productivity-hacks.jpg" alt="AI Productivity Hacks to Reimagine Your Workday and Career" width="400"></td>
   </tr>
   <tr>
-    <td align="center"><b>Copilot in Outlook: Maximize Your Workday Efficiency</b><br><img src="certificates/10-copilot-in-outlook.jpg" alt="Copilot in Outlook: Maximize Your Workday Efficiency" width="400"></td>
-    <td align="center"><b>Copilot in PowerPoint: From Prompt to Presentation</b><br><img src="certificates/11-copilot-in-powerpoint.jpg" alt="Copilot in PowerPoint: From Prompt to Presentation" width="400"></td>
+    <td align="center"><b>Copilot in Outlook: Maximize Your Workday Efficiency</b><br><img src="certificates/linkedin-learning/10-copilot-in-outlook.jpg" alt="Copilot in Outlook: Maximize Your Workday Efficiency" width="400"></td>
+    <td align="center"><b>Copilot in PowerPoint: From Prompt to Presentation</b><br><img src="certificates/linkedin-learning/11-copilot-in-powerpoint.jpg" alt="Copilot in PowerPoint: From Prompt to Presentation" width="400"></td>
   </tr>
   <tr>
-    <td align="center"><b>Microsoft Copilot: The Art of Prompting</b><br><img src="certificates/12-microsoft-copilot-art-of-prompting.jpg" alt="Microsoft Copilot: The Art of Prompting" width="400"></td>
-    <td align="center"><b>Amplify Your Critical Thinking with Generative AI</b><br><img src="certificates/13-amplify-critical-thinking-generative-ai.jpg" alt="Amplify Your Critical Thinking with Generative AI" width="400"></td>
+    <td align="center"><b>Microsoft Copilot: The Art of Prompting</b><br><img src="certificates/linkedin-learning/12-microsoft-copilot-art-of-prompting.jpg" alt="Microsoft Copilot: The Art of Prompting" width="400"></td>
+    <td align="center"><b>Amplify Your Critical Thinking with Generative AI</b><br><img src="certificates/linkedin-learning/13-amplify-critical-thinking-generative-ai.jpg" alt="Amplify Your Critical Thinking with Generative AI" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Copilot in Teams: AI-Powered Collaboration</b><br><img src="certificates/linkedin-learning/14-copilot-in-teams-ai-powered-collaboration.jpg" alt="Copilot in Teams: AI-Powered Collaboration" width="400"></td>
+    <td align="center"><b>Responsible AI for Managers</b><br><img src="certificates/linkedin-learning/16-responsible-ai-for-managers.jpg" alt="Responsible AI for Managers" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Enhance Your Coaching Impact with AI</b><br><img src="certificates/linkedin-learning/17-enhance-your-coaching-impact-with-ai.jpg" alt="Enhance Your Coaching Impact with AI" width="400"></td>
+    <td align="center"><b>Building a Collaborative Team Culture with AI</b><br><img src="certificates/linkedin-learning/18-building-a-collaborative-team-culture-with-ai.jpg" alt="Building a Collaborative Team Culture with AI" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Become an AI-Powered People Manager (2025)</b><br><img src="certificates/linkedin-learning/19-become-an-ai-powered-people-manager-2025.jpg" alt="Become an AI-Powered People Manager (2025)" width="400"></td>
+    <td align="center"><b>The Manager's Guide to Career Conversations in the Age of AI</b><br><img src="certificates/linkedin-learning/20-managers-guide-to-career-conversations-age-of-ai.jpg" alt="The Manager's Guide to Career Conversations in the Age of AI" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Integrating Generative AI into the Creative Process</b><br><img src="certificates/linkedin-learning/22-integrating-generative-ai-into-creative-process.jpg" alt="Integrating Generative AI into the Creative Process" width="400"></td>
+    <td align="center"><b>Excel with Copilot: AI-Driven Data Analysis</b><br><img src="certificates/linkedin-learning/23-excel-with-copilot-ai-driven-data-analysis.jpg" alt="Excel with Copilot: AI-Driven Data Analysis" width="400"></td>
   </tr>
 </table>
 
@@ -138,8 +154,15 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
 
 <table>
   <tr>
-    <td align="center"><b>Career Essentials in Cybersecurity by Microsoft and LinkedIn</b><br><img src="certificates/05-career-essentials-in-cybersecurity.jpg" alt="Career Essentials in Cybersecurity by Microsoft and LinkedIn" width="400"></td>
-    <td align="center"><b>Microsoft Security Essentials Professional Certificate by Microsoft and LinkedIn</b><br><img src="certificates/07-microsoft-security-essentials-professional-certificate.jpg" alt="Microsoft Security Essentials Professional Certificate by Microsoft and LinkedIn" width="400"></td>
+    <td align="center"><b>Career Essentials in Cybersecurity by Microsoft and LinkedIn</b><br><img src="certificates/microsoft/05-career-essentials-in-cybersecurity.jpg" alt="Career Essentials in Cybersecurity by Microsoft and LinkedIn" width="400"></td>
+    <td align="center"><b>Microsoft Security Essentials Professional Certificate by Microsoft and LinkedIn</b><br><img src="certificates/microsoft/07-microsoft-security-essentials-professional-certificate.jpg" alt="Microsoft Security Essentials Professional Certificate by Microsoft and LinkedIn" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Career Essentials in Generative AI by Microsoft and LinkedIn</b><br><img src="certificates/microsoft/15-career-essentials-in-generative-ai.jpg" alt="Career Essentials in Generative AI by Microsoft and LinkedIn" width="400"></td>
+    <td align="center"><b>AI for Managers by Microsoft and LinkedIn</b><br><img src="certificates/microsoft/21-ai-for-managers.jpg" alt="AI for Managers by Microsoft and LinkedIn" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Build Your Generative AI Productivity Skills with Microsoft and LinkedIn</b><br><img src="certificates/microsoft/24-build-your-generative-ai-productivity-skills.jpg" alt="Build Your Generative AI Productivity Skills with Microsoft and LinkedIn" width="400"></td>
   </tr>
 </table>
 
