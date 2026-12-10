@@ -146,6 +146,9 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
     <td align="center"><b>Integrating Generative AI into the Creative Process</b><br><img src="certificates/linkedin-learning/22-integrating-generative-ai-into-creative-process.jpg" alt="Integrating Generative AI into the Creative Process" width="400"></td>
     <td align="center"><b>Excel with Copilot: AI-Driven Data Analysis</b><br><img src="certificates/linkedin-learning/23-excel-with-copilot-ai-driven-data-analysis.jpg" alt="Excel with Copilot: AI-Driven Data Analysis" width="400"></td>
   </tr>
+  <tr>
+    <td align="center"><b>Microsoft Azure AI Essentials: Workloads and Machine Learning on Azure</b><br><img src="certificates/linkedin-learning/31-microsoft-azure-ai-essentials-workloads-and-machine-learning-on-azure.jpg" alt="Microsoft Azure AI Essentials: Workloads and Machine Learning on Azure" width="400"></td>
+  </tr>
 </table>
 
 ---
@@ -163,6 +166,23 @@ More of my work is in the repositories below — including [farhaniqbal.live](ht
   </tr>
   <tr>
     <td align="center"><b>Build Your Generative AI Productivity Skills with Microsoft and LinkedIn</b><br><img src="certificates/microsoft/24-build-your-generative-ai-productivity-skills.jpg" alt="Build Your Generative AI Productivity Skills with Microsoft and LinkedIn" width="400"></td>
+    <td align="center"><b>Microsoft Copilot for Productivity by Microsoft and LinkedIn</b><br><img src="certificates/microsoft/25-microsoft-copilot-for-productivity.jpg" alt="Microsoft Copilot for Productivity by Microsoft and LinkedIn" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Microsoft Azure Essentials by Microsoft Press</b><br><img src="certificates/microsoft/26-microsoft-azure-essentials.jpg" alt="Microsoft Azure Essentials by Microsoft Press" width="400"></td>
+    <td align="center"><b>Microsoft Azure Essentials Professional Certificate by Microsoft and LinkedIn</b><br><img src="certificates/microsoft/27-microsoft-azure-essentials-professional-certificate.jpg" alt="Microsoft Azure Essentials Professional Certificate by Microsoft and LinkedIn" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Leveraging AI in Your Nonprofit Role by Microsoft and NetHope</b><br><img src="certificates/microsoft/28-leveraging-ai-in-your-nonprofit-role.jpg" alt="Leveraging AI in Your Nonprofit Role by Microsoft and NetHope" width="400"></td>
+    <td align="center"><b>Leveraging AI in Your Nonprofit Organization by Microsoft and NetHope</b><br><img src="certificates/microsoft/29-leveraging-ai-in-your-nonprofit-organization.jpg" alt="Leveraging AI in Your Nonprofit Organization by Microsoft and NetHope" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI for Nonprofits Professional Certificate by Microsoft Elevate, LinkedIn, and NetHope</b><br><img src="certificates/microsoft/30-ai-for-nonprofits-professional-certificate.jpg" alt="AI for Nonprofits Professional Certificate by Microsoft Elevate, LinkedIn, and NetHope" width="400"></td>
+    <td align="center"><b>Microsoft Azure AI Essentials Professional Certificate by Microsoft and LinkedIn</b><br><img src="certificates/microsoft/32-microsoft-azure-ai-essentials-professional-certificate.jpg" alt="Microsoft Azure AI Essentials Professional Certificate by Microsoft and LinkedIn" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Microsoft Copilot Essentials by Microsoft Press</b><br><img src="certificates/microsoft/33-microsoft-copilot-essentials.jpg" alt="Microsoft Copilot Essentials by Microsoft Press" width="400"></td>
+    <td align="center"><b>Microsoft 365 Copilot Essentials Professional Certificate by Microsoft and LinkedIn</b><br><img src="certificates/microsoft/34-microsoft-365-copilot-essentials-professional-certificate.jpg" alt="Microsoft 365 Copilot Essentials Professional Certificate by Microsoft and LinkedIn" width="400"></td>
   </tr>
 </table>
 
